@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "games": 1309,
+ "games": 1310,
  "games_outside": 72,
  "home_field": 4.5,
  "sigma": 21.0,
@@ -662,7 +662,7 @@
   },
   {
    "team": "The Emery/Weiner School-Houston",
-   "rating": 77.2,
+   "rating": 77.3,
    "sd": 7.0,
    "rated": 12,
    "rated_outside": 0,
@@ -682,7 +682,7 @@
     77.9,
     77.2,
     77.8,
-    77.2
+    77.3
    ],
    "rated_trend": [
     3,
@@ -1013,7 +1013,7 @@
   },
   {
    "team": "Bracken Christian School-Bulverde",
-   "rating": 68.0,
+   "rating": 68.1,
    "sd": 8.7,
    "rated": 12,
    "rated_outside": 0,
@@ -1033,7 +1033,7 @@
     72.9,
     68.0,
     68.2,
-    68.0
+    68.1
    ],
    "rated_trend": [
     3,
@@ -1052,11 +1052,11 @@
   },
   {
    "team": "Grace Academy Griffins",
-   "rating": 67.0,
-   "sd": 11.2,
-   "rated": 12,
+   "rating": 67.7,
+   "sd": 10.9,
+   "rated": 13,
    "rated_outside": 0,
-   "won": 12,
+   "won": 13,
    "lost": 0,
    "tied": 0,
    "was": 67.3,
@@ -1072,7 +1072,7 @@
     66.8,
     66.7,
     67.3,
-    67.0
+    67.7
    ],
    "rated_trend": [
     3,
@@ -1086,7 +1086,7 @@
     10,
     11,
     12,
-    12
+    13
    ]
   },
   {
@@ -1871,7 +1871,7 @@
   },
   {
    "team": "Milford",
-   "rating": 52.1,
+   "rating": 52.2,
    "sd": 7.3,
    "rated": 11,
    "rated_outside": 0,
@@ -1891,7 +1891,7 @@
     50.3,
     51.6,
     55.9,
-    52.1
+    52.2
    ],
    "rated_trend": [
     3,
@@ -2183,7 +2183,7 @@
   },
   {
    "team": "Faith Academy of Marble Falls",
-   "rating": 42.8,
+   "rating": 42.9,
    "sd": 7.8,
    "rated": 11,
    "rated_outside": 0,
@@ -2203,7 +2203,7 @@
     42.3,
     43.6,
     43.1,
-    42.8
+    42.9
    ],
    "rated_trend": [
     4,
@@ -2806,6 +2806,45 @@
    ]
   },
   {
+   "team": "Founders Classical Academy of Leander",
+   "rating": 32.8,
+   "sd": 7.7,
+   "rated": 11,
+   "rated_outside": 0,
+   "won": 5,
+   "lost": 6,
+   "tied": 0,
+   "was": 33.0,
+   "trend": [
+    23.0,
+    30.8,
+    31.7,
+    25.4,
+    28.7,
+    29.5,
+    28.2,
+    30.6,
+    34.0,
+    32.3,
+    33.0,
+    32.8
+   ],
+   "rated_trend": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    7,
+    8,
+    9,
+    10,
+    11,
+    11,
+    11
+   ]
+  },
+  {
    "team": "Kingdom Preparatory Academy-Lubbock",
    "rating": 32.7,
    "sd": 8.3,
@@ -2839,45 +2878,6 @@
     9,
     10,
     11,
-    11,
-    11,
-    11
-   ]
-  },
-  {
-   "team": "Founders Classical Academy of Leander",
-   "rating": 32.7,
-   "sd": 7.7,
-   "rated": 11,
-   "rated_outside": 0,
-   "won": 5,
-   "lost": 6,
-   "tied": 0,
-   "was": 33.0,
-   "trend": [
-    23.0,
-    30.8,
-    31.7,
-    25.4,
-    28.7,
-    29.5,
-    28.2,
-    30.6,
-    34.0,
-    32.3,
-    33.0,
-    32.7
-   ],
-   "rated_trend": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    7,
-    8,
-    9,
-    10,
     11,
     11,
     11
@@ -3587,7 +3587,7 @@
   },
   {
    "team": "Williamson County Homeschool (WILCO)",
-   "rating": 23.1,
+   "rating": 23.2,
    "sd": 8.3,
    "rated": 10,
    "rated_outside": 0,
@@ -3607,7 +3607,7 @@
     21.2,
     23.2,
     23.4,
-    23.1
+    23.2
    ],
    "rated_trend": [
     3,
@@ -5030,7 +5030,7 @@
   },
   {
    "team": "Trinidad",
-   "rating": 3.5,
+   "rating": 3.4,
    "sd": 7.8,
    "rated": 9,
    "rated_outside": 1,
@@ -5050,7 +5050,7 @@
     1.2,
     2.3,
     3.5,
-    3.5
+    3.4
    ],
    "rated_trend": [
     3,
@@ -5108,7 +5108,7 @@
   },
   {
    "team": "Sidney",
-   "rating": 2.8,
+   "rating": 2.9,
    "sd": 8.2,
    "rated": 9,
    "rated_outside": 0,
@@ -5128,7 +5128,7 @@
     -6.7,
     0.8,
     1.7,
-    2.8
+    2.9
    ],
    "rated_trend": [
     3,
@@ -5303,7 +5303,7 @@
   },
   {
    "team": "Annapolis Christian Academy-Corpus Christi",
-   "rating": -0.9,
+   "rating": -1.0,
    "sd": 9.1,
    "rated": 7,
    "rated_outside": 0,
@@ -5323,7 +5323,7 @@
     1.0,
     1.3,
     -1.0,
-    -0.9
+    -1.0
    ],
    "rated_trend": [
     3,
@@ -5615,12 +5615,12 @@
   },
   {
    "team": "Vitoria Gators",
-   "rating": -6.3,
+   "rating": -6.6,
    "sd": 7.5,
-   "rated": 10,
+   "rated": 11,
    "rated_outside": 1,
    "won": 9,
-   "lost": 1,
+   "lost": 2,
    "tied": 0,
    "was": -6.3,
    "trend": [
@@ -5635,7 +5635,7 @@
     -5.4,
     -5.8,
     -6.3,
-    -6.3
+    -6.6
    ],
    "rated_trend": [
     2,
@@ -5649,7 +5649,7 @@
     8,
     9,
     10,
-    10
+    11
    ]
   },
   {
@@ -5810,7 +5810,7 @@
   },
   {
    "team": "Jubilee Brownsville",
-   "rating": -8.6,
+   "rating": -8.7,
    "sd": 10.2,
    "rated": 6,
    "rated_outside": 0,
@@ -5830,7 +5830,7 @@
     -7.2,
     -7.4,
     -8.5,
-    -8.6
+    -8.7
    ],
    "rated_trend": [
     2,
@@ -6044,7 +6044,7 @@
   },
   {
    "team": "Morgan",
-   "rating": -10.6,
+   "rating": -10.7,
    "sd": 9.0,
    "rated": 9,
    "rated_outside": 0,
@@ -6064,7 +6064,7 @@
     -9.6,
     -11.5,
     -10.9,
-    -10.6
+    -10.7
    ],
    "rated_trend": [
     3,
@@ -6238,45 +6238,6 @@
    ]
   },
   {
-   "team": "Lefors",
-   "rating": -13.6,
-   "sd": 9.1,
-   "rated": 8,
-   "rated_outside": 1,
-   "won": 4,
-   "lost": 5,
-   "tied": 0,
-   "was": -13.6,
-   "trend": [
-    -30.3,
-    -20.6,
-    -15.6,
-    -15.9,
-    -7.5,
-    -13.0,
-    -8.8,
-    -10.4,
-    -11.9,
-    -13.8,
-    -13.6,
-    -13.6
-   ],
-   "rated_trend": [
-    3,
-    3,
-    4,
-    4,
-    5,
-    6,
-    7,
-    7,
-    7,
-    8,
-    8,
-    8
-   ]
-  },
-  {
    "team": "Ovilla Christian High School-Red Oak",
    "rating": -13.6,
    "sd": 8.1,
@@ -6313,6 +6274,45 @@
     11,
     11,
     11
+   ]
+  },
+  {
+   "team": "Lefors",
+   "rating": -13.6,
+   "sd": 9.1,
+   "rated": 8,
+   "rated_outside": 1,
+   "won": 4,
+   "lost": 5,
+   "tied": 0,
+   "was": -13.6,
+   "trend": [
+    -30.3,
+    -20.6,
+    -15.6,
+    -15.9,
+    -7.5,
+    -13.0,
+    -8.8,
+    -10.4,
+    -11.9,
+    -13.8,
+    -13.6,
+    -13.6
+   ],
+   "rated_trend": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8
    ]
   },
   {
@@ -6473,7 +6473,7 @@
   },
   {
    "team": "Town East",
-   "rating": -16.3,
+   "rating": -16.4,
    "sd": 7.6,
    "rated": 9,
    "rated_outside": 2,
@@ -6493,7 +6493,7 @@
     -15.4,
     -10.8,
     -16.2,
-    -16.3
+    -16.4
    ],
    "rated_trend": [
     2,
@@ -6551,7 +6551,7 @@
   },
   {
    "team": "Arlington Heights Christian School",
-   "rating": -16.6,
+   "rating": -16.7,
    "sd": 8.1,
    "rated": 10,
    "rated_outside": 0,
@@ -6571,7 +6571,7 @@
     -11.2,
     -14.5,
     -16.6,
-    -16.6
+    -16.7
    ],
    "rated_trend": [
     2,
@@ -6825,7 +6825,7 @@
   },
   {
    "team": "Second Baptist School UM-Cypress",
-   "rating": -19.4,
+   "rating": -19.3,
    "sd": 9.3,
    "rated": 8,
    "rated_outside": 0,
@@ -6845,7 +6845,7 @@
     -18.6,
     -19.2,
     -19.0,
-    -19.4
+    -19.3
    ],
    "rated_trend": [
     3,
@@ -6904,7 +6904,7 @@
   {
    "team": "Garland Christian Academy",
    "rating": -19.8,
-   "sd": 8.7,
+   "sd": 8.6,
    "rated": 9,
    "rated_outside": 0,
    "won": 0,
@@ -7020,7 +7020,7 @@
   },
   {
    "team": "New Braunfels Thunder",
-   "rating": -21.3,
+   "rating": -21.4,
    "sd": 8.2,
    "rated": 8,
    "rated_outside": 2,
@@ -7040,7 +7040,7 @@
     -21.0,
     -19.6,
     -21.3,
-    -21.3
+    -21.4
    ],
    "rated_trend": [
     2,
@@ -7331,45 +7331,6 @@
    ]
   },
   {
-   "team": "Jubilee San Antonio",
-   "rating": -25.4,
-   "sd": 7.7,
-   "rated": 10,
-   "rated_outside": 1,
-   "won": 7,
-   "lost": 3,
-   "tied": 0,
-   "was": -25.4,
-   "trend": [
-    6.1,
-    -0.5,
-    -4.1,
-    -3.6,
-    -6.0,
-    -12.8,
-    -14.5,
-    -20.3,
-    -23.6,
-    -23.0,
-    -25.4,
-    -25.4
-   ],
-   "rated_trend": [
-    3,
-    3,
-    4,
-    4,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    10
-   ]
-  },
-  {
    "team": "Texas School for the Deaf-Austin",
    "rating": -25.4,
    "sd": 8.6,
@@ -7406,6 +7367,45 @@
     6,
     6,
     6
+   ]
+  },
+  {
+   "team": "Jubilee San Antonio",
+   "rating": -25.4,
+   "sd": 7.7,
+   "rated": 10,
+   "rated_outside": 1,
+   "won": 7,
+   "lost": 3,
+   "tied": 0,
+   "was": -25.4,
+   "trend": [
+    6.1,
+    -0.5,
+    -4.1,
+    -3.6,
+    -6.0,
+    -12.8,
+    -14.5,
+    -20.3,
+    -23.6,
+    -23.0,
+    -25.4,
+    -25.4
+   ],
+   "rated_trend": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    10
    ]
   },
   {
@@ -7644,7 +7644,7 @@
   },
   {
    "team": "Hill Country Knights",
-   "rating": -28.7,
+   "rating": -28.8,
    "sd": 8.1,
    "rated": 8,
    "rated_outside": 1,
@@ -7664,7 +7664,7 @@
     -28.4,
     -27.8,
     -28.6,
-    -28.7
+    -28.8
    ],
    "rated_trend": [
     2,
@@ -8346,7 +8346,7 @@
   },
   {
    "team": "Prairie Lea",
-   "rating": -36.7,
+   "rating": -36.8,
    "sd": 8.8,
    "rated": 9,
    "rated_outside": 0,
@@ -8366,7 +8366,7 @@
     -35.0,
     -35.3,
     -36.8,
-    -36.7
+    -36.8
    ],
    "rated_trend": [
     3,
@@ -8435,7 +8435,7 @@
    "trend": [
     -59.4,
     -48.7,
-    -52.0,
+    -52.1,
     -48.8,
     -48.3,
     -42.1,
@@ -8501,45 +8501,6 @@
    ]
   },
   {
-   "team": "CenTex Chargers Homeschool Sports Association",
-   "rating": -40.7,
-   "sd": 7.7,
-   "rated": 8,
-   "rated_outside": 3,
-   "won": 1,
-   "lost": 7,
-   "tied": 0,
-   "was": -40.6,
-   "trend": [
-    -34.4,
-    -38.3,
-    -38.0,
-    -42.2,
-    -40.6,
-    -43.9,
-    -43.6,
-    -45.4,
-    -37.6,
-    -40.5,
-    -40.6,
-    -40.7
-   ],
-   "rated_trend": [
-    3,
-    3,
-    4,
-    5,
-    6,
-    6,
-    7,
-    8,
-    8,
-    8,
-    8,
-    8
-   ]
-  },
-  {
    "team": "Midland Texas Leadership Charter Academy",
    "rating": -40.7,
    "sd": 9.7,
@@ -8576,6 +8537,45 @@
     7,
     7,
     7
+   ]
+  },
+  {
+   "team": "CenTex Chargers Homeschool Sports Association",
+   "rating": -40.8,
+   "sd": 7.7,
+   "rated": 8,
+   "rated_outside": 3,
+   "won": 1,
+   "lost": 7,
+   "tied": 0,
+   "was": -40.6,
+   "trend": [
+    -34.4,
+    -38.3,
+    -38.0,
+    -42.2,
+    -40.6,
+    -43.9,
+    -43.6,
+    -45.4,
+    -37.6,
+    -40.5,
+    -40.6,
+    -40.8
+   ],
+   "rated_trend": [
+    3,
+    3,
+    4,
+    5,
+    6,
+    6,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8
    ]
   },
   {
@@ -8658,7 +8658,7 @@
   },
   {
    "team": "San Juan Diego Catholic HS-Austin",
-   "rating": -42.3,
+   "rating": -42.4,
    "sd": 10.6,
    "rated": 4,
    "rated_outside": 0,
@@ -8678,7 +8678,7 @@
     -41.5,
     -41.4,
     -42.3,
-    -42.3
+    -42.4
    ],
    "rated_trend": [
     2,
@@ -9556,7 +9556,7 @@
   },
   {
    "team": "Coastal Christian Homeschool",
-   "rating": -54.6,
+   "rating": -54.7,
    "sd": 8.7,
    "rated": 9,
    "rated_outside": 0,
@@ -9576,7 +9576,7 @@
     -53.4,
     -53.2,
     -54.6,
-    -54.6
+    -54.7
    ],
    "rated_trend": [
     3,
@@ -9751,7 +9751,7 @@
   },
   {
    "team": "Jubilee Lake View",
-   "rating": -58.8,
+   "rating": -58.9,
    "sd": 8.9,
    "rated": 6,
    "rated_outside": 3,
@@ -9771,7 +9771,7 @@
     -58.1,
     -57.2,
     -58.8,
-    -58.8
+    -58.9
    ],
    "rated_trend": [
     1,
@@ -10376,7 +10376,7 @@
   },
   {
    "team": "Victoria Inc. (Cobras)",
-   "rating": -82.5,
+   "rating": -82.6,
    "sd": 10.0,
    "rated": 10,
    "rated_outside": 0,
@@ -10396,7 +10396,7 @@
     -80.9,
     -80.7,
     -82.3,
-    -82.5
+    -82.6
    ],
    "rated_trend": [
     3,
@@ -10493,7 +10493,7 @@
   },
   {
    "team": "Big Springs Charter School",
-   "rating": -84.9,
+   "rating": -85.0,
    "sd": 10.6,
    "rated": 7,
    "rated_outside": 1,
@@ -10513,7 +10513,7 @@
     -83.6,
     -83.4,
     -84.8,
-    -84.9
+    -85.0
    ],
    "rated_trend": [
     3,
@@ -10927,5 +10927,5 @@
   4.6,
   4.5
  ],
- "inputs_sha256": "6fc807a1aafd63e0a186b5e64090857268ccaf4a84623e5fc8172771f930d4cd"
+ "inputs_sha256": "1398c2ebd39c163c200ebe9061f58a87719662795104af89fb8acf47105a2c31"
 }
